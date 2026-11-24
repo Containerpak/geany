@@ -4,7 +4,7 @@
   "name": "Geany",
   "description": "A fast editor with project and build support.",
   "version": "2.1",
-  "image": "ghcr.io/containerpak/geany@sha256:d663488bb5d3c66815438fb63c66cd03efc7a01800df45606754ffc4314b02b3",
+  "image": "ghcr.io/containerpak/geany@sha256:eda996d77e85fb1ba4c5feffb7744ee006023e0f02096b6c5246bf498ac40e38",
   "binaries": [
     "/usr/bin/geany"
   ],
